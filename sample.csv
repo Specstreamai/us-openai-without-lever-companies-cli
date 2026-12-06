@@ -1,0 +1,51 @@
+company_name,domain,stack_description,domain_authority,country,server_platform,hiring_status,source
+GitHub,github.com,Uses OpenAI without Lever,85,United States,GitHub Pages,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Cloudflare,cloudflare.com,Uses OpenAI without Lever,79,Global,Cloudflare,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Box,box.com,Uses OpenAI without Lever,75,United States,Cloudflare,Hiring (6 open roles),https://web.mktg.box.com/en-ca/legal/subprocessors
+Mailchimp,mailchimp.com,Uses OpenAI without Lever,74,United States,Envoy,Not hiring,https://mailchimp.com/legal/subprocessors/
+SurveyMonkey,surveymonkey.com,Uses OpenAI without Lever,74,United States,Nginx,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Qualtrics,qualtrics.com,Uses OpenAI without Lever,72,United States,Nginx,Hiring (10 open roles),https://www.qualtrics.com/subprocessor-list/
+Jotform,jotform.com,Uses OpenAI without Lever,71,United States,Cloudflare,Not hiring,https://www.jotform.com/subprocessors/
+Asana,asana.com,Uses OpenAI without Lever,69,United States,Netlify,Hiring (133 open roles),https://asana.com/it/terms/subprocessors
+Figma,figma.com,Uses OpenAI without Lever,69,United States,Nginx,Not hiring,https://www.figma.com/sub-processors/
+HackerOne,hackerone.com,Uses OpenAI without Lever,69,United States,Cloudflare,Not hiring,https://www.hackerone.com/terms/subprocessors
+Redis,redis.io,Uses OpenAI without Lever,68,United States,Cloudflare,Not hiring,https://redis.io/legal/subprocessors/
+Sprout Social,sproutsocial.com,Uses OpenAI without Lever,68,United States,Pagely Ares,Not hiring,https://sproutsocial.com/de/legal/subprocessors/
+Zapier,zapier.com,Uses OpenAI without Lever,68,United States,Nginx,Not hiring,https://zapier.com/legal/subprocessors
+AppsFlyer,appsflyer.com,Uses OpenAI without Lever,67,United States,Af Wh Impressions S2S Api,Not hiring,https://www.appsflyer.com/legal/subprocessors/
+Gallup.com,gallup.com,Uses OpenAI without Lever,67,United States,Microsoft IIS,Not hiring,https://www.gallup.com/329909/sub-processor.aspx
+Twilio,twilio.com,Uses OpenAI without Lever,66,United States,Vercel,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Workable,workable.com,Uses OpenAI without Lever,65,Nigeria,Cloudflare,Hiring (181 open roles),https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Uses OpenAI without Lever,65,Singapore,Cloudflare,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Cloudinary,cloudinary.com,Uses OpenAI without Lever,65,Global,Cloudflare,Not hiring,https://cloudinary.com/trust/subprocessors
+Perplexity AI,perplexity.ai,Uses OpenAI without Lever,65,United States,Cloudflare,Not hiring,https://trust.perplexity.ai/subprocessors
+Twilio,segment.com,Uses OpenAI without Lever,65,United States,Nginx,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Zoom,zoom.com,Uses OpenAI without Lever,65,United States,Apache,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Airtable,airtable.com,Uses OpenAI without Lever,64,United States,Apache,Not hiring,https://www.airtable.com/company/subprocessors
+ClickUp,clickup.com,Uses OpenAI without Lever,64,United States,Amazon CloudFront,Not hiring,https://clickup.com/terms/dpa/subprocessors
+Feedly,feedly.com,Uses OpenAI without Lever,64,United States,Cloudflare,Not hiring,https://feedly.com/legal/subprocessors
+LangChain,langchain.com,Uses OpenAI without Lever,64,United States,Vercel,Not hiring,https://trust.langchain.com/subprocessors
+Flipsnack,flipsnack.com,Uses OpenAI without Lever,63,United States,Flipsnackserver,Not hiring,https://legal.flipsnack.com/flipsnack-sub-processors
+Intercom,intercom.com,Uses OpenAI without Lever,63,United States,Nginx,Not hiring,https://www.intercom.com/legal/subprocessors-list
+Hemingwayapp,hemingwayapp.com,Uses OpenAI without Lever,62,United States,Cloudflare,Not hiring,https://hemingwayapp.com/legal/subprocessor-list
+Crowdin,crowdin.com,Uses OpenAI without Lever,61,Estonia,Nginx,Not hiring,https://support.crowdin.com/sub-processors/
+Datadog,datadoghq.com,Uses OpenAI without Lever,61,United States,Amazon S3,Not hiring,https://www.datadoghq.com/legal/subprocessors/
+Luma,luma.com,Uses OpenAI without Lever,61,United States,Cloudflare,Not hiring,https://luma.com/subprocessors
+Articulate,articulate.com,Uses OpenAI without Lever,60,United States,Apache,Not hiring,https://www.articulate.com/trust/gdpr/subprocessors/
+Brightcove,brightcove.com,Uses OpenAI without Lever,60,United States,Amazon S3,Not hiring,https://www.brightcove.com/legal/services-subprocessors
+Klaviyo,klaviyo.com,Uses OpenAI without Lever,60,United States,Nginx,Not hiring,https://www.klaviyo.com/legal/subprocessors
+Mixmax,mixmax.com,Uses OpenAI without Lever,60,United States,Cloudflare,Not hiring,https://www.mixmax.com/legal/subprocessors
+Algolia,algolia.com,Uses OpenAI without Lever,59,United States,Google Cloud,Not hiring,https://www.algolia.com/policies/infrastructure-and-sub-processors
+Be My Eyes,bemyeyes.com,Uses OpenAI without Lever,59,United States,Cloudflare,Not hiring,https://trust.bemyeyes.com/subprocessors
+Grafana Labs,grafana.com,Uses OpenAI without Lever,59,United Kingdom,Nginx,Not hiring,https://grafana.com/legal/list-of-subprocessors/
+Hubstaff,hubstaff.com,Uses OpenAI without Lever,59,United States,Cloudflare,Not hiring,https://trust.hubstaff.com/subprocessors
+LexisNexis,lexisnexis.com,Uses OpenAI without Lever,59,United Kingdom,Apache,Not hiring,https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+tawk.to,tawk.to,Uses OpenAI without Lever,59,United States,Cloudflare,Not hiring,https://www.tawk.to/data-protection/sub-processors/
+CodeSignal,codesignal.com,Uses OpenAI without Lever,58,United States,Vercel,Not hiring,https://trust.codesignal.com/subprocessors
+Common Sense Media,commonsensemedia.org,Uses OpenAI without Lever,58,United States,Cloudflare,Not hiring,https://www.commonsensemedia.org/about-us/subprocessor-list
+Descript,descript.com,Uses OpenAI without Lever,58,United States,Nginx,Not hiring,https://www.descript.com/subprocessors
+Help Scout,helpscout.com,Uses OpenAI without Lever,58,United States,Vercel,Not hiring,https://www.helpscout.com/company/legal/sub-processors/
+Otter.ai,otter.ai,Uses OpenAI without Lever,58,United States,Cloudflare,Not hiring,https://otter.ai/subprocessors
+Replit,replit.com,Uses OpenAI without Lever,58,United States,Cloudflare,Not hiring,https://replit.com/subprocessors
+Tryinteract,tryinteract.com,Uses OpenAI without Lever,58,United States,Netlify,Not hiring,https://www.tryinteract.com/subprocessors/
+Rapid7,rapid7.com,Uses OpenAI without Lever,57,United States,Cloudflare,Hiring (20 open roles),https://www.rapid7.com/legal/subprocessors/
